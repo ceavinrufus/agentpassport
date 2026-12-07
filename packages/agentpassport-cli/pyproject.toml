@@ -1,6 +1,6 @@
 [project]
 name = "agentpassport-cli"
-version = "0.3.4"
+version = "0.4.0"
 description = "CLI tools for agentpassport trace viewing and key management"
 readme = "README.md"
 license = "Apache-2.0"

@@ -1,6 +1,6 @@
 [project]
 name = "agentpassport-adapters"
-version = "0.3.4"
+version = "0.4.0"
 description = "MCP and REST adapters for agentpassport agents"
 readme = "README.md"
 license = "Apache-2.0"
