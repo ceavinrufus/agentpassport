@@ -18,7 +18,7 @@ def test_extracts_version_with_or_without_v_prefix():
 
 
 def test_versions_since_0_3_0_are_present():
-    for version in ("0.3.4", "0.3.3", "0.3.2"):
+    for version in ("0.4.0", "0.3.4", "0.3.3", "0.3.2"):
         section = extract_changelog_section(CHANGELOG, version)
         assert section.startswith(f"## [{version}]"), version
 
