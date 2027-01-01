@@ -604,18 +604,20 @@ wheels = [
 
 [[package]]
 name = "fastapi"
-version = "0.136.1"
+version = "0.170.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
+    { name = "anyio" },
+    { name = "opentelemetry-api" },
     { name = "pydantic" },
     { name = "starlette" },
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5d/45/c130091c2dfa061bbfe3150f2a5091ef1adf149f2a8d2ae769ecaf6e99a2/fastapi-0.136.1.tar.gz", hash = "sha256:7af665ad7acfa0a3baf8983d393b6b471b9da10ede59c60045f49fbc89a0fa7f", size = 397448, upload-time = "2026-04-23T16:49:44.046Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/91/a3fd65972b31254ee279dc4c1c42d58444ea38deee46c0a23fc7caf108ef/fastapi-0.170.3.tar.gz", hash = "sha256:cf1487c3dd14e500d41cf15b3ffe0f926f31a167954941ebd3f4406f2a5c22c0", size = 582865, upload-time = "2026-12-29T15:49:28.579Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5a/ff/2e4eca3ade2c22fe1dea7043b8ee9dabe47753349eb1b56a202de8af6349/fastapi-0.136.1-py3-none-any.whl", hash = "sha256:a6e9d7eeada96c93a4d69cb03836b44fa34e2854accb7244a1ece36cd4781c3f", size = 117683, upload-time = "2026-04-23T16:49:42.437Z" },
+    { url = "https://files.pythonhosted.org/packages/31/7d/52223defcf5d50a218e447a5b37088757c78f2d1baf417762e4efa39e365/fastapi-0.170.3-py3-none-any.whl", hash = "sha256:1bc7bfcd9fdc0eea8817a9e97b1eb4dddbe0fa0fd1518e6635eb38e2412655f9", size = 170545, upload-time = "2026-12-29T15:49:27.02Z" },
 ]
 
 [[package]]
